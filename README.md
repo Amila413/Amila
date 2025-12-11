@@ -18,11 +18,10 @@ QA Engineer с практическим опытом тестирования в
 
 | Категория | Инструменты и технологии |
 | :--- | :--- |
-| **Тестирование** | Функциональное, Регрессионное, Smoke, UI/UX, API, Интеграционное, Исследовательское |
-| **Инструменты** | Jira, Confluence, TestRail, Postman, Swagger, Charles Proxy, Chrome DevTools |
-| **Базы данных & ПО** | SQL (базовые запросы), Git, 1С:Предприятие |
-| **Документация** | Тест-планы, чек-листы, тест-кейсы, баг-репорты |
-| **Методологии** | Agile (Scrum, Kanban) |
+| **Тестирование** | Функциональное, Регрессионное, Smoke, UI/UX, API, Интеграционное |
+| **Инструменты QA** | Jira, Confluence, Postman, Swagger, Charles Proxy, Chrome DevTools |
+| **Дизайн & UI** | **Figma, Adobe Photoshop, Illustrator, After Effects** |
+| **Базы данных & ПО** | SQL (базовые запросы), Git, Docker, 1С:Предприятие |
 
 ---
 
